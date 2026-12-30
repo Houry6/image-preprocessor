@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "image-preprocessor"
+version = "0.1.0"
+description = "Prétraitement d'un dossier d'images pour la computer vision"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["opencv-python", "numpy"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

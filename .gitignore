@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+
+# Images : ni les originales ni les résultats ne sont versionnés
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
